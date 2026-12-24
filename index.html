@@ -28,7 +28,6 @@
         <div class="hero-bg" style="background-image:url('imagenes/grupo_1.webp')"></div>
         <div class="hero-overlay"></div>
 
-        <!-- Copos de nieve sutiles (solo diciembre) -->
         <div class="nieve" id="nieve" aria-hidden="true"></div>
 
         <div class="menu-hamburguesa">
@@ -39,7 +38,7 @@
 
         <div class="hero-content">
             <h1 class="hero-title">Jueces<span>5</span></h1>
-            <p class="hero-tagline">Cantemos juntos al Señor.</p>
+            <p class="hero-tagline">Cantemos juntos al <strong>Señor</strong>.</p>
             <div class="hero-actions">
                 <a href="#" class="btn-primary" data-page="canciones">Escuchar</a>
                 <a href="#" class="btn-ghost" data-page="integrantes">Conócenos</a>
@@ -52,6 +51,7 @@
                 <li><a href="#" class="nav-link" data-page="integrantes">Integrantes</a></li>
                 <li><a href="#" class="nav-link" data-page="galeria">Galería</a></li>
                 <li><a href="#" class="nav-link" data-page="canciones">Canciones</a></li>
+                <li><a href="#donacionFija" class="nav-link nav-scroll" data-scroll="donacionFija">Apóyanos</a></li>
                 <li><a href="https://jueces5-6.github.io/letras/" class="nav-link nav-externo" target="_blank" rel="noopener noreferrer">Letras ↗</a></li>
             </ul>
         </nav>
@@ -66,6 +66,7 @@
                 <li><a href="#" class="nav-link" data-page="integrantes">Integrantes</a></li>
                 <li><a href="#" class="nav-link" data-page="galeria">Galería</a></li>
                 <li><a href="#" class="nav-link" data-page="canciones">Canciones</a></li>
+                <li><a href="#donacionFija" class="nav-link nav-scroll" data-scroll="donacionFija">Apóyanos</a></li>
                 <li><a href="https://jueces5-6.github.io/letras/" class="nav-link nav-externo" target="_blank" rel="noopener noreferrer">Letras ↗</a></li>
             </ul>
         </div>
@@ -81,8 +82,9 @@
             <section id="bio" class="bio-section">
                 <h2>Quiénes somos</h2>
                 <div class="bio-text">
-                    <p>Jueces5 es una banda de música cristiana nacida en 2023 en Santa Isabel de las Lajas, Cienfuegos. Somos siete amigos unidos por la música y la fe.</p>
-                    <p>Grabamos nuestro primer álbum, <em>Adorarte</em>, con la ilusión de transmitir el Evangelio a través de melodías que acerquen a las personas a Dios.</p>
+                    <p><strong>Jueces5</strong> es una banda de <strong>música cristiana</strong> nacida en <strong>2023</strong> en <a href="https://es.wikipedia.org/wiki/Lajas_(Cuba)" target="_blank" rel="noopener noreferrer">Santa Isabel de las Lajas / Cienfuegos</a>. Somos siete amigos unidos por la música y la fe.</p>
+                    <p>Llevamos <strong>más de 50 conciertos</strong> juntos, compartiendo escenario en La Habana, Cienfuegos, Camagüey y otros lugares de Cuba.</p>
+                    <p>Grabamos nuestro primer álbum, <strong><em>Adorarte</em></strong>, con la ilusión de transmitir el Evangelio a través de melodías que acerquen a las personas a <strong>Dios</strong>. Por ahora el álbum tiene solo 3 canciones, pero estamos en proceso de completarlo para el año 2027.</p>
                     <p>No nos limitamos a un género: del rock a la cumbia, del pop a la balada. Lo que nos mueve es cantar al Señor.</p>
                 </div>
                 <div class="bio-stats">
@@ -230,7 +232,7 @@
                 </div>
                 <div class="galeria">
                     <!-- Conciertos -->
-                     <figure data-categoria="conciertos">
+                    <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/concierto_navidad_lajas/a.webp" alt="Concierto de Navidad" loading="lazy">
                         <figcaption>Concierto de Navidad, Santa Isabel de las Lajas.</figcaption>
                     </figure>
@@ -307,7 +309,7 @@
                         <figcaption>Primer instrumental.</figcaption>
                     </figure>
                     <!-- Cumpleaños -->
-                     <figure data-categoria="cumpleanos">
+                    <figure data-categoria="cumpleanos">
                         <img src="imagenes/cumpleaños/cumple_karen/a.webp" alt="Karen" loading="lazy">
                         <figcaption>Celebrando el cumpleaños de Karen.</figcaption>
                     </figure>
@@ -333,7 +335,6 @@
                     <figure data-categoria="personal"><img src="imagenes/personal/l.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
                     <figure data-categoria="personal"><img src="imagenes/personal/m.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
                 </div>
-                </div>
             </section>
         </div>
 
@@ -341,13 +342,6 @@
         <div id="canciones" class="page">
             <section class="canciones-section">
                 <h2>Nuestra música</h2>
-
-                <div class="letras-cta">
-                    <p>¿Quieres leer y cantar nuestras letras?</p>
-                    <a href="https://jueces5-6.github.io/letras/" class="btn-letras" target="_blank" rel="noopener noreferrer">
-                        Ver todas las letras ↗
-                    </a>
-                </div>
 
                 <div class="canciones-lista">
                     <div class="cancion">
@@ -410,6 +404,23 @@
             </section>
         </div>
 
+        <!-- ---------- DONACIONES FIJAS (siempre al final) ---------- -->
+        <section class="donacion-fija" id="donacionFija">
+            <div class="donacion-wrap">
+                <div class="donacion-titulo">Apóyanos</div>
+                <div class="donacion-card">
+                    <p>Si deseas apoyar nuestro ministerio, puedes transferir a esta tarjeta. ¡Dios te bendiga!</p>
+                    <div class="tarjeta-numero" id="tarjetaNumeroFija">9205 0699 9107 1373</div>
+                    <button class="btn-copiar" id="btnCopiarFija" aria-label="Copiar número de tarjeta">Copiar número</button>
+                    <div class="donacion-nombre">Titular: Jueces5</div>
+                    <div class="donacion-confirmacion">
+                        <span>¿Donaste? Avísanos al:</span>
+                        <span class="numero-confirmacion">58731619</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- ============ FOOTER ============ -->
@@ -427,7 +438,7 @@
                 </a>
             </div>
             <p>&copy; 2023 Jueces5 - Todos los derechos reservados</p>
-                        <p class="footer-letras">
+            <p class="footer-letras">
                 <a href="https://jueces5-6.github.io/letras/" target="_blank" rel="noopener noreferrer">Letras de nuestras canciones ↗</a>
             </p>
             <p class="creditos">Desarrollo web: <a href="mailto:tu@email.com">Emanuel.J</a></p>

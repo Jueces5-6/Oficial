@@ -25,12 +25,33 @@ function irAPagina(pageId) {
     window.scrollTo(0, 0);
 }
 
-// Todos los enlaces con data-page (nav desktop, nav móvil, botones hero)
 document.querySelectorAll('[data-page]').forEach(el => {
     el.addEventListener('click', function(e) {
         e.preventDefault();
         const pageId = this.getAttribute('data-page');
         irAPagina(pageId);
+    });
+});
+
+/* ============ ENLACES QUE HACEN SCROLL A UNA SECCIÓN ============ */
+document.querySelectorAll('[data-scroll]').forEach(el => {
+    el.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('data-scroll');
+        const target = document.getElementById(targetId);
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        // Cerrar menú móvil si está abierto
+        const mobileNav = document.querySelector('.mobile-nav');
+        const menuOverlay = document.querySelector('.menu-overlay');
+        const hamburger = document.querySelector('.menu-hamburguesa');
+        if (mobileNav && mobileNav.classList.contains('active')) {
+            if (hamburger) hamburger.classList.remove('active');
+            mobileNav.classList.remove('active');
+            if (menuOverlay) menuOverlay.classList.remove('active');
+            document.body.classList.remove('menu-open');
+        }
     });
 });
 
@@ -221,19 +242,18 @@ document.addEventListener('DOMContentLoaded', function() {
 
     closeMenu.addEventListener('click', closeMobileMenu);
     menuOverlay.addEventListener('click', closeMobileMenu);
-    // Cierra el menú al pulsar cualquier enlace dentro del menú móvil
     document.querySelectorAll('.mobile-nav .nav-link').forEach(link => {
         link.addEventListener('click', closeMobileMenu);
     });
 
     window.addEventListener('scroll', function() {
-    const scrollPosition = window.scrollY;
-    if (scrollPosition > 100) {
-        hamburger.style.top = '15px';
-    } else {
-        hamburger.style.top = '20px';
-    }
-   });
+        const scrollPosition = window.scrollY;
+        if (scrollPosition > 100) {
+            hamburger.style.top = '15px';
+        } else {
+            hamburger.style.top = '20px';
+        }
+    });
 });
 
 /* ============ HEADER SCROLL ============ */
@@ -265,25 +285,55 @@ document.querySelectorAll('.btn-compartir').forEach(btn => {
     });
 });
 
-/* ============ COPOS DE NIEVE (solo diciembre) ============ */
+/* ============ COPOS DE NIEVE (siempre visibles) ============ */
 document.addEventListener('DOMContentLoaded', function() {
-    const mes = new Date().getMonth(); // 0 = enero, 11 = diciembre
-    const esNavidad = true; // cámbialo a (mes === 11) cuando quieras que sea automático
-
-    if (!esNavidad) return;
-
     const nieve = document.getElementById('nieve');
-    if (nieve) {
-        const copos = 18;
-        for (let i = 0; i < copos; i++) {
-            const s = document.createElement('span');
-            s.textContent = i % 3 === 0 ? '❄' : (i % 3 === 1 ? '✦' : '❅');
-            s.style.left = Math.random() * 100 + '%';
-            s.style.fontSize = (10 + Math.random() * 14) + 'px';
-            s.style.animationDuration = (8 + Math.random() * 12) + 's';
-            s.style.animationDelay = (Math.random() * 8) + 's';
-            s.style.opacity = (0.4 + Math.random() * 0.5);
-            nieve.appendChild(s);
-        }
+    if (!nieve) return;
+    const copos = 18;
+    for (let i = 0; i < copos; i++) {
+        const s = document.createElement('span');
+        s.textContent = i % 3 === 0 ? '❄' : (i % 3 === 1 ? '✦' : '❅');
+        s.style.left = Math.random() * 100 + '%';
+        s.style.fontSize = (10 + Math.random() * 14) + 'px';
+        s.style.animationDuration = (8 + Math.random() * 12) + 's';
+        s.style.animationDelay = (Math.random() * 8) + 's';
+        s.style.opacity = (0.4 + Math.random() * 0.5);
+        nieve.appendChild(s);
     }
+});
+
+/* ============ BOTÓN COPIAR TARJETA (DONACIONES) ============ */
+document.addEventListener('DOMContentLoaded', function() {
+    const btn = document.getElementById('btnCopiarFija');
+    const tarjeta = document.getElementById('tarjetaNumeroFija');
+    if (!btn || !tarjeta) return;
+
+    btn.addEventListener('click', async () => {
+        const numero = tarjeta.textContent.replace(/\s+/g, '');
+        try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                await navigator.clipboard.writeText(numero);
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = numero;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+            }
+            btn.textContent = '✓ Copiado';
+            btn.classList.add('copiado');
+            setTimeout(() => {
+                btn.textContent = 'Copiar número';
+                btn.classList.remove('copiado');
+            }, 1800);
+        } catch (err) {
+            btn.textContent = 'No se pudo copiar';
+            setTimeout(() => {
+                btn.textContent = 'Copiar número';
+            }, 1800);
+        }
+    });
 });
