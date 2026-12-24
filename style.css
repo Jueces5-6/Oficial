@@ -832,3 +832,93 @@ footer::before{
   .close-lightbox{top:15px;right:15px;font-size:32px}
   .lightbox-caption{font-size:.9rem;padding:10px}
 }
+/* ============ ENLACE A LETRAS ============ */
+.nav-externo{
+  position:relative;
+}
+.nav-externo::after{
+  display:none; /* no queremos la línea animada en el enlace externo */
+}
+.nav-externo:hover{
+  color:var(--accent-color);
+}
+
+/* Botón destacado en la sección de canciones */
+.letras-cta{
+  max-width:700px;
+  margin:0 auto 2rem;
+  padding:1.8rem 1.5rem;
+  background:var(--primary-color);
+  color:#fff;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 8px 25px rgba(26,46,74,.15);
+  position:relative;
+  overflow:hidden;
+}
+.letras-cta::before{
+  content:'';
+  position:absolute;
+  top:0;
+  left:0;
+  right:0;
+  height:4px;
+  background:linear-gradient(90deg,var(--accent-color),var(--secondary-color));
+}
+.letras-cta p{
+  font-size:1.1rem;
+  margin-bottom:1.2rem;
+  font-family:'Montserrat',sans-serif;
+  font-weight:600;
+  opacity:.95;
+}
+.btn-letras{
+  display:inline-block;
+  padding:.85rem 2rem;
+  background:var(--accent-color);
+  color:var(--primary-color);
+  text-decoration:none;
+  border-radius:50px;
+  font-weight:700;
+  font-family:'Montserrat',sans-serif;
+  font-size:.95rem;
+  letter-spacing:.05em;
+  transition:all .3s;
+  box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+.btn-letras:hover{
+  background:#fff;
+  color:var(--primary-color);
+  transform:translateY(-3px);
+  box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+/* Enlace en el footer */
+.footer-letras{
+  margin-top:.8rem;
+  font-size:.95rem;
+}
+.footer-letras a{
+  color:var(--accent-color);
+  text-decoration:none;
+  font-weight:600;
+  transition:all .3s;
+}
+.footer-letras a:hover{
+  color:#fff;
+  text-decoration:underline;
+}
+
+/* Responsive */
+@media (max-width:480px){
+  .letras-cta{
+    padding:1.5rem 1rem;
+  }
+  .letras-cta p{
+    font-size:1rem;
+  }
+  .btn-letras{
+    padding:.75rem 1.6rem;
+    font-size:.85rem;
+  }
+}
