@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Próximos conciertos de Jueces5 - Banda de música cristiana de Cuba.">
+    <meta name="keywords" content="conciertos, eventos, música cristiana, Cuba, Jueces5">
+    <meta name="author" content="Jueces5">
+    <title>Próximos Conciertos | Jueces5</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" as="style">
+    <link rel="preload" href="../imagenes/grupo_3.webp" as="image" imagesrcset="../imagenes/grupo_3-400.webp 400w, ../imagenes/grupo_3-800.webp 800w" imagesizes="100vw">   
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="icon" href="../icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="conciertos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="background-slideshow">
+            <div class="slide active" style="background-image: url('../imagenes/grupo_1.webp')"></div>
+            <div class="slide" style="background-image: url('../imagenes/grupo_2.webp')"></div>
+            <div class="slide" style="background-image: url('../imagenes/grupo_3.webp')"></div>
+            <div class="overlay"></div>
+        </div>
+        <div class="container">
+            <button class="hamburger-menu" aria-label="Menú">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <div class="logo-container">
+                <div class="logo">
+                    <span class="logo-text">Jueces</span>
+                    <span class="logo-number">5</span>
+                    <div class="cruz-animada"></div>
+                </div>
+                <div class="logo-image">
+                    <img src="imagenes/grupo_en_B_y_N.webp" alt="Logo de Jueces5" loading="lazy" width="500" height="300">
+                </div>
+            </div>
+            <div class="slogan">Próximos eventos y conciertos de Jueces5</div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="conciertos.html" class="nav-link active">Conciertos</a></li>
+                    <li><a href="index.html#integrantes" class="nav-link">Integrantes</a></li>
+                    <li><a href="index.html#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="index.html#canciones" class="nav-link">Canciones</a></li>
+                </ul>
+            </nav>
+        </div>
+        <nav class="mobile-nav">
+            <div class="mobile-nav-content">
+                <button class="close-menu" aria-label="Cerrar menú">
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul>
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="conciertos.html" class="nav-link active">Conciertos</a></li>
+                    <li><a href="index.html#integrantes" class="nav-link">Integrantes</a></li>
+                    <li><a href="index.html#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="index.html#canciones" class="nav-link">Canciones</a></li>
+                    <li><a href="index.html#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container">
+        <section class="hero-conciertos">
+            <div class="hero-content">
+                <h1>Vive la experiencia Jueces5</h1>
+                <p class="hero-subtitle">Música que inspira, mensajes que transforman</p>
+                <div class="countdown-container">
+                    <p>Próximo concierto en:</p>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span id="days">00</span>
+                            <span>Días</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="hours">00</span>
+                            <span>Horas</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="minutes">00</span>
+                            <span>Minutos</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="seconds">00</span>
+                            <span>Segundos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="../imagenes/concierto_hero.webp" alt="Jueces5 en concierto" loading="lazy">
+            </div>
+        </section>
+        
+        <section class="proximos-eventos">
+            <div class="section-header">
+                <h2>Próximos Conciertos</h2>
+                <p class="section-subtitle">No te pierdas nuestras próximas presentaciones</p>
+                <div class="decorative-line"></div>
+            </div>
+            <div class="eventos-lista">
+                <div class="evento-card">
+                    <div class="evento-imagen">
+                        <img src="../imagenes/grupo_2.webp" alt="Concierto en la Parroquia" loading="lazy">
+                        <div class="evento-fecha">
+                            <span class="dia">07</span>
+                            <span class="mes">SEP</span>
+                        </div>
+                    </div>
+                    <div class="evento-info">
+                        <div class="evento-tags">
+                            <span class="tag especial">Evento Especial</span>
+                            <span class="tag colaboracion">Colaboración</span>
+                        </div>
+                        <h3>Concierto en la Parroquia</h3>
+                        <p class="evento-lugar"><i class="fas fa-map-marker-alt"></i> Santa Isabel de las Lajas, Cienfuegos</p>
+                        <p class="evento-desc">Junto a los Mariachis "Galanes Aztecas" en un evento especial de música cristiana que unirá lo tradicional con lo contemporáneo.</p>
+                        <div class="evento-detalles">
+                            <p><i class="fas fa-clock"></i> 7:00 PM</p>
+                            <p><i class="fas fa-users"></i> Capacidad limitada</p>
+                        </div>
+                        <div class="evento-acciones">
+                            <button class="btn-mas-info">Más información</button>
+                            <button class="btn-compartir"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evento-card destacado">
+                    <div class="evento-imagen">
+                        <img src="../imagenes/festival_cristiano.webp" alt="Festival de Música Cristiana" loading="lazy">
+                        <div class="evento-fecha">
+                            <span class="dia">15</span>
+                            <span class="mes">OCT</span>
+                        </div>
+                        <div class="destacado-badge">Recomendado</div>
+                    </div>
+                    <div class="evento-info">
+                        <div class="evento-tags">
+                            <span class="tag festival">Festival</span>
+                            <span class="tag multitudinario">Evento Multitudinario</span>
+                        </div>
+                        <h3>Festival de Música Cristiana</h3>
+                        <p class="evento-lugar"><i class="fas fa-map-marker-alt"></i> Cienfuegos</p>
+                        <p class="evento-desc">Participación en el festival anual que reúne a los mejores grupos cristianos de la región. Este año con un repertorio especial y sorpresas.</p>
+                        <div class="evento-detalles">
+                            <p><i class="fas fa-clock"></i> 5:00 PM</p>
+                            <p><i class="fas fa-child"></i> Capacidad limitada</p>
+                        </div>
+                        <div class="evento-acciones">
+                            <button class="btn-mas-info">Más información</button>
+                            <button class="btn-compartir"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evento-card">
+                    <div class="evento-imagen">
+                        <img src="../imagenes/concierto_navidad.webp" alt="Concierto de Navidad" loading="lazy">
+                        <div class="evento-fecha">
+                            <span class="dia">24</span>
+                            <span class="mes">DIC</span>
+                        </div>
+                    </div>
+                    <div class="evento-info">
+                        <div class="evento-tags">
+                            <span class="tag navidad">Navideño</span>
+                            <span class="tag familiar">Evento Familiar</span>
+                        </div>
+                        <h3>Concierto de Navidad</h3>
+                        <p class="evento-lugar"><i class="fas fa-map-marker-alt"></i> Teatro Tomás Terry, Cienfuegos</p>
+                        <p class="evento-desc">Evento especial de Navidad con nuestro repertorio de villancicos renovados y canciones propias en un marco histórico espectacular.</p>
+                        <div class="evento-detalles">
+                            <p><i class="fas fa-clock"></i> 8:00 PM</p>
+                            <p><i class="fas fa-gift"></i> Sorpresas navideñas</p>
+                        </div>
+                        <div class="evento-acciones">
+                            <button class="btn-mas-info">Más información</button>
+                            <button class="btn-compartir"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="testimonios">
+            <div class="section-header">
+                <h2>Lo que dicen de nuestros conciertos</h2>
+                <p class="section-subtitle">Experiencias vividas por nuestro público</p>
+                <div class="decorative-line"></div>
+            </div>
+            <div class="testimonios-container">
+                <div class="testimonio-card">
+                    <div class="testimonio-header">
+                        <img src="../imagenes/testimonio1.webp" alt="María G." class="testimonio-foto" loading="lazy">
+                        <div class="testimonio-info">
+                            <h4>María G.</h4>
+                            <div class="estrellas">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonio-texto">"El concierto de Jueces5 fue una experiencia espiritual increíble. La energía y el mensaje llegaron directo al corazón. ¡No me lo pierdo la próxima vez!"</p>
+                    <p class="testimonio-evento">Concierto de Primavera 2025</p>
+                </div>
+                
+                <div class="testimonio-card">
+                    <div class="testimonio-header">
+                        <img src="../imagenes/testimonio2.webp" alt="Carlos M." class="testimonio-foto" loading="lazy">
+                        <div class="testimonio-info">
+                            <h4>Carlos M.</h4>
+                            <div class="estrellas">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonio-texto">"Llevé a mi familia y fue la mejor decisión. Los niños disfrutaron tanto como los adultos. La combinación de música y mensaje es perfecta."</p>
+                    <p class="testimonio-evento">Festival Juvenil 2025</p>
+                </div>
+                
+                <div class="testimonio-card">
+                    <div class="testimonio-header">
+                        <img src="../imagenes/testimonio3.webp" alt="Padre Roberto" class="testimonio-foto" loading="lazy">
+                        <div class="testimonio-info">
+                            <h4>Padre Roberto</h4>
+                            <div class="estrellas">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonio-texto">"Como párroco, valoro mucho el trabajo de Jueces5. Su música acerca a los jóvenes a la fe de una manera auténtica y contemporánea."</p>
+                    <p class="testimonio-evento">Retiro Parroquial 2025</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="eventos-pasados">
+            <div class="section-header">
+                <h2>Eventos Anteriores</h2>
+                <p class="section-subtitle">Momentos que hemos compartido</p>
+                <div class="decorative-line"></div>
+            </div>
+            <div class="eventos-lista">
+                <div class="evento-card pasado">
+                    <div class="evento-imagen">
+                        <img src="../imagenes/grupo_2.webp" alt="JDJ Cienfuegos" loading="lazy">
+                        <div class="evento-fecha">
+                            <span class="dia">12</span>
+                            <span class="mes">JUN</span>
+                        </div>
+                    </div>
+                    <div class="evento-info">
+                        <h3>JDJ Cienfuegos</h3>
+                        <p class="evento-lugar"><i class="fas fa-map-marker-alt"></i> Cienfuegos</p>
+                        <p class="evento-desc">Participación en la Jornada Diocesana de la Juventud con más de 500 jóvenes presentes.</p>
+                        <div class="evento-galeria">
+                            <span><i class="fas fa-camera"></i> 24 fotos</span>
+                            <button class="btn-ver-galeria">Ver galería</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evento-card pasado">
+                    <div class="evento-imagen">
+                        <img src="../imagenes/evento_pasado2.webp" alt="Concierto en Rodas" loading="lazy">
+                        <div class="evento-fecha">
+                            <span class="dia">30</span>
+                            <span class="mes">MAY</span>
+                        </div>
+                    </div>
+                    <div class="evento-info">
+                        <h3>Concierto en Rodas</h3>
+                        <p class="evento-lugar"><i class="fas fa-map-marker-alt"></i> Rodas, Cienfuegos</p>
+                        <p class="evento-desc">Presentación en la fiesta patronal de nuestra Señora del Carmen con lleno total.</p>
+                        <div class="evento-galeria">
+                            <span><i class="fas fa-camera"></i> 18 fotos</span>
+                            <button class="btn-ver-galeria">Ver galería</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evento-card pasado">
+                    <div class="evento-imagen">
+                        <img src="../imagenes/evento_pasado3.webp" alt="Retiro Juvenil" loading="lazy">
+                        <div class="evento-fecha">
+                            <span class="dia">15</span>
+                            <span class="mes">ABR</span>
+                        </div>
+                    </div>
+                    <div class="evento-info">
+                        <h3>Retiro Juvenil</h3>
+                        <p class="evento-lugar"><i class="fas fa-map-marker-alt"></i> Seminario San Carlos</p>
+                        <p class="evento-desc">Participación especial en el retiro juvenil diocesano con música para la reflexión.</p>
+                        <div class="evento-galeria">
+                            <span><i class="fas fa-camera"></i> 32 fotos</span>
+                            <button class="btn-ver-galeria">Ver galería</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="boletin">
+            <div class="boletin-container">
+                <div class="boletin-info">
+                    <h2>No te pierdas ningún evento</h2>
+                    <p>Suscríbete a nuestro boletín para recibir información sobre:</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Próximos conciertos</li>
+                        <li><i class="fas fa-check-circle"></i> Contenido exclusivo</li>
+                        <li><i class="fas fa-check-circle"></i> Sorpresas especiales</li>
+                    </ul>
+                </div>
+                <form class="form-suscripcion">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Tu correo electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ciudad">Ciudad</label>
+                        <select id="ciudad">
+                            <option value="">Selecciona tu ciudad</option>
+                            <option value="cienfuegos">Cienfuegos</option>
+                            <option value="lajas">Santa Isabel de las Lajas</option>
+                            <option value="rodas">Rodas</option>
+                            <option value="otra">Otra</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-suscribir">Suscribirme <i class="fas fa-paper-plane"></i></button>
+                    <p class="privacidad">Respetamos tu privacidad. No compartiremos tu información.</p>
+                </form>
+            </div>
+        </section>
+        
+        <section class="contacto-conciertos">
+            <div class="section-header">
+                <h2>¿Quieres que actuemos en tu evento?</h2>
+                <p class="section-subtitle">Contáctanos para más información</p>
+                <div class="decorative-line"></div>
+            </div>
+            <div class="contacto-container">
+                <div class="contacto-info">
+                    <div class="contacto-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h4>Eventos Especiales</h4>
+                        <p>Bodas, bautizos, confirmaciones y celebraciones religiosas</p>
+                    </div>
+                    <div class="contacto-item">
+                        <i class="fas fa-church"></i>
+                        <h4>Parroquias</h4>
+                        <p>Presentaciones en misas, vigilias y encuentros parroquiales</p>
+                    </div>
+                    <div class="contacto-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Eventos Juveniles</h4>
+                        <p>Retiros, festivales y jornadas juveniles</p>
+                    </div>
+                </div>
+                <div class="contacto-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="contacto-nombre">Nombre</label>
+                            <input type="text" id="contacto-nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contacto-email">Email</label>
+                            <input type="email" id="contacto-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contacto-telefono">Teléfono</label>
+                            <input type="tel" id="contacto-telefono">
+                        </div>
+                        <div class="form-group">
+                            <label for="contacto-evento">Tipo de evento</label>
+                            <select id="contacto-evento">
+                                <option value="">Selecciona el tipo de evento</option>
+                                <option value="religioso">Evento Religioso</option>
+                                <option value="festival">Festival o Concierto</option>
+                                <option value="personal">Evento Personal (Boda, Bautizo, etc.)</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contacto-mensaje">Mensaje</label>
+                            <textarea id="contacto-mensaje" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-enviar">Enviar solicitud <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="redes-sociales">
+                <p>Síguenos en redes sociales:</p>
+                <div class="redes-links">
+                    <a href="#" class="red-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="red-social"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="red-social"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="red-social"><i class="fab fa-spotify"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col logo-footer">
+                    <div class="logo">
+                        <span class="logo-text">Jueces</span>
+                        <span class="logo-number">5</span>
+                        <div class="cruz-animada"></div>
+                    </div>
+                    <p class="footer-desc">Música cristiana contemporánea con mensajes que transforman vidas.</p>
+                    <div class="footer-redes">
+                        <a href="#" class="red-social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="red-social"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="red-social"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="red-social"><i class="fab fa-spotify"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col enlaces">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="#">Conciertos</a></li>
+                        <li><a href="../index.html#galeria">Galería</a></li>
+                        <li><a href="../index.html#canciones">Canciones</a></li>
+                        <li><a href="../index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col contacto">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Cienfuegos, Cuba</li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:+5351234567">+53 51234567</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:conciertos@jueces5.com">jueces5000@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col boletin-footer">
+                    <h4>Newsletter</h4>
+                    <p>Suscríbete para recibir nuestras novedades.</p>
+                    <form class="footer-suscripcion">
+                        <input type="email" placeholder="Tu email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Jueces5 - Todos los derechos reservados</p>
+                <p class="creditos">Desarrollo web: <a href="mailto:tu@email.com">Emanuel.J</a></p>
+            </div>
+        </div>
+    </footer>
+    
+    <button class="btn-subir" title="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- Modal para más información -->
+    <div class="modal" id="modal-evento">
+        <div class="modal-contenido">
+            <span class="cerrar-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-titulo"></h2>
+                <p class="modal-fecha" id="modal-fecha"></p>
+                <p class="modal-lugar" id="modal-lugar"></p>
+                <div class="modal-tags" id="modal-tags"></div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-imagen">
+                    <img id="modal-imagen" src="" alt="">
+                </div>
+                <div class="modal-detalles" id="modal-detalles"></div>
+            </div>
+            <div class="modal-footer">
+                <div class="modal-galeria" id="modal-galeria"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="../main.js"></script>
+    <script src="../conciertos/conciertos.js"></script>
+</body>
+</html>
