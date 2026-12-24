@@ -8,177 +8,222 @@
     <meta name="keywords" content="música cristiana, Cuba, Jueces5, adoración, banda cristiana">
     <meta name="author" content="Jueces5">
     <title>Jueces5 - Música con Fe</title>
+
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" as="style">
-    <link rel="preload" href="imagenes/grupo_3.webp" as="image" imagesrcset="imagenes/grupo_3-400.webp 400w, imagenes/grupo_3-800.webp 800w" imagesizes="100vw">   
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" as="style">
+    <link rel="preload" href="imagenes/grupo_3.webp" as="image" imagesrcset="imagenes/grupo_3-400.webp 400w, imagenes/grupo_3-800.webp 800w" imagesizes="100vw">
+
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div class="background-slideshow">
-            <div class="slide active" style="background-image: url('imagenes/grupo_1.webp')"></div>
-            <div class="slide" style="background-image: url('imagenes/grupo_2.webp')"></div>
-            <div class="slide" style="background-image: url('imagenes/grupo_3.webp')"></div>
-            <div class="overlay"></div>
+
+    <!-- ============ HEADER / HERO ============ -->
+    <header class="hero" id="hero">
+        <div class="hero-bg" style="background-image:url('imagenes/grupo_1.webp')"></div>
+        <div class="hero-overlay"></div>
+
+        <!-- Copos de nieve sutiles (solo diciembre) -->
+        <div class="nieve" id="nieve" aria-hidden="true"></div>
+
+        <div class="menu-hamburguesa">
+            <div class="hamburger-icon">
+                <span></span><span></span><span></span>
+            </div>
         </div>
-        <div class="container">
-            <div class="menu-hamburguesa">
-                <div class="hamburger-icon">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Jueces<span>5</span></h1>
+            <p class="hero-tagline">Cantemos juntos al Señor.</p>
+            <div class="hero-actions">
+                <a href="#" class="btn-primary" data-page="canciones">Escuchar</a>
+                <a href="#" class="btn-ghost" data-page="integrantes">Conócenos</a>
             </div>
-            <div class="logo-container">
-                <div class="logo">
-                    <span class="logo-text">Jueces</span>
-                    <span class="logo-number">5</span>
-                    <div class="cruz-animada"></div>
-                </div>
-                <div class="logo-image">
-                    <img src="imagenes/grupo en B y N.webp" alt="Logo de Jueces5" loading="lazy" width="500" height="300">
-                </div>
-            </div>
-            <div class="slogan">Una banda apasionada por crear música que inspire emociones y aumente la fe de nuestra audiencia</div>
-            <nav class="desktop-nav">
-                <ul>
-                    <li><a href="#" class="nav-link" data-page="inicio">Inicio</a></li>
-                    <li><a href="#" class="nav-link" data-page="integrantes">Integrantes</a></li>
-                    <li><a href="#" class="nav-link" data-page="galeria">Galería</a></li>
-                    <li><a href="#" class="nav-link" data-page="canciones">Canciones</a></li>
-                </ul>
-            </nav>
         </div>
-        <nav class="mobile-nav">
-            <div class="mobile-nav-content">
-                <div class="close-menu">
-                    <span></span>
-                    <span></span>
-                </div>
-                <ul>
-                    <li><a href="#" class="nav-link" data-page="inicio">Inicio</a></li>
-                    <li><a href="#" class="nav-link" data-page="integrantes">Integrantes</a></li>
-                    <li><a href="#" class="nav-link" data-page="galeria">Galería</a></li>
-                    <li><a href="#" class="nav-link" data-page="canciones">Canciones</a></li>
-                </ul>
-            </div>
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="#" class="nav-link active" data-page="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-link" data-page="integrantes">Integrantes</a></li>
+                <li><a href="#" class="nav-link" data-page="galeria">Galería</a></li>
+                <li><a href="#" class="nav-link" data-page="canciones">Canciones</a></li>
+            </ul>
         </nav>
     </header>
-    <main class="container">
+
+    <!-- ============ MENÚ MÓVIL ============ -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-content">
+            <div class="close-menu"><span></span><span></span></div>
+            <ul>
+                <li><a href="#" class="nav-link" data-page="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-link" data-page="integrantes">Integrantes</a></li>
+                <li><a href="#" class="nav-link" data-page="galeria">Galería</a></li>
+                <li><a href="#" class="nav-link" data-page="canciones">Canciones</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============ MAIN ============ -->
+    <main>
+
+        <!-- ---------- PÁGINA: INICIO ---------- -->
         <div id="inicio" class="page active">
-            <section>
-                <div class="historia"><h2>Sobre nosotros</h2>
-                    <p>Jueces5 es un grupo de música cristiana de <a href="https://es.wikipedia.org/wiki/Lajas_(Cuba)" target="_blank" rel="noopener noreferrer">Santa Isabel de las Lajas/Cienfuegos/Cuba</a>, formado por amigos unidos por la pasión de la música y la fé. Nacimos en 2023 y actualmente estamos grabando nuestro primer álbum "Adorarte", un proyecto lleno de ilusión y entrega. Desde nuestros inicios, buscamos transmitir el mensaje del Evangelio y la experiencia de fe a través de melodías que inspiren y acerquen a las personas a Dios.
+
+            <!-- BIO -->
+            <section id="bio" class="bio-section">
+                <h2>Quiénes somos</h2>
+                <div class="bio-text">
+                    <p>Jueces5 es una banda de música cristiana nacida en 2023 en Santa Isabel de las Lajas, Cienfuegos. Somos siete amigos unidos por la música y la fe.</p>
+                    <p>Grabamos nuestro primer álbum, <em>Adorarte</em>, con la ilusión de transmitir el Evangelio a través de melodías que acerquen a las personas a Dios.</p>
+                    <p>No nos limitamos a un género: del rock a la cumbia, del pop a la balada. Lo que nos mueve es cantar al Señor.</p>
+                </div>
+                <div class="bio-stats">
+                    <div><strong>2023</strong><span>año de formación</span></div>
+                    <div><strong>6</strong><span>integrantes</span></div>
+                    <div><strong>3</strong><span>canciones grabadas</span></div>
+                    <div><strong>1</strong><span>álbum en proceso</span></div>
                 </div>
             </section>
-            <section>
-                <h2>Próximos Eventos</h2>   
+
+            <!-- EL NOMBRE -->
+            <section class="nombre-section">
+                <blockquote class="cita-biblica">
+                    «¡Escuchen, reyes! ¡Presten oídos, príncipes!<br>
+                    Yo voy a cantar, voy a cantar al Señor,<br>
+                    celebraré al Señor, el Dios de Israel.»
+                    <cite>Jueces 5:3</cite>
+                </blockquote>
+                <p class="nombre-explica">De ahí viene nuestro nombre: una llamada a cantar al Señor con todo lo que somos y tenemos.</p>
+            </section>
+
+            <!-- EVENTOS -->
+            <section class="eventos-section">
+                <h2>Próximos eventos</h2>
                 <div class="eventos">
-                    <div class="evento"><div class="fecha">7 de septiembre, 2025</div>
+                    <div class="evento">
+                        <div class="fecha">25<br><small>dic 2026</small></div>
                         <div class="detalles">
-                            <h3>Concierto en la parroquia. <a href="https://es.wikipedia.org/wiki/Lajas_(Cuba)" target="_blank" rel="noopener noreferrer">Lajas/Cienfuegos</a></h3>
-                            <p>Junto a los Mariachis "Galanes Aztecas" </p></div>
-                    </div>                  
+                            <h3>Concierto en la parroquia. <a href="https://es.wikipedia.org/wiki/Lajas_(Cuba)" target="_blank" rel="noopener noreferrer">Lajas / Cienfuegos</a></h3>
+                            <p>Concierto de Navidad</p>
+                        </div>
+                    </div>
                 </div>
             </section>
-            <section><h2>Preguntas Frecuentes</h2>
-                <div class="faq-item">
-                    <div class="faq-question">¿Cuál es el significado detrás del nombre Jueces5?</div>
-                    <div class="faq-answer">
-                    <p>El nombre del grupo surgió a partir de un pensamiento: "cantar alabanzas al Señor" y es justo en el libro Jueces5, capítulo 5 versículo 3 donde mejor se describe: "¡Escuchen, reyes! ¡Presten oídos, príncipes! Yo voy a cantar, voy a cantar al Señor, celebraré al Señor, el Dios de Israel". Por eso nuestra misión es clara: anunciar a Cristo con todo lo que somos y tenemos.
-                </div></div>
+
+            <!-- FAQ -->
+            <section class="faq-section">
+                <h2>Preguntas frecuentes</h2>
+
                 <div class="faq-item">
                     <div class="faq-question">¿Cómo se formó el grupo?</div>
                     <div class="faq-answer">
-                    <p>Nunca se pensó que el grupo llegaría hasta donde ha llegado. Cuando Jueces5 se formó solo había guitarra, batería y 3 amigos con una idea nada seria de formar un grupo. La primera presentación con una guitarra como bajo, sin cantante y un poco improvisada. Lo que surgió como un juego se convirtió en un proyecto, una familia y una historia.
-                </div></div>
+                        <p>Nunca se pensó que el grupo llegaría hasta donde ha llegado. Cuando Jueces5 se formó solo había guitarra, batería y 3 amigos con una idea nada seria de formar un grupo. La primera presentación con una guitarra como bajo, sin cantante y un poco improvisada. Lo que surgió como un juego se convirtió en un proyecto, una familia y una historia.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <div class="faq-question">¿Quiénes conforman Jueces5?</div>
                     <div class="faq-answer">
-                    <p>Actualmente Jueces5 se compone de 7 miembros Pedro, Christian, Angel Luis, Adriana, Emanuel, Yaniela y Jessica, siendo estas ultimas los miembros mas recientes. Conoce más sobre cada integrante en nuestra sección dedicada.</p>
-                </div></div>
+                        <p>Actualmente Jueces5 se compone de 6 miembros. Conoce más sobre cada integrante en nuestra sección dedicada.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <div class="faq-question">¿Cómo describirían su estilo musical?</div>
                     <div class="faq-answer">
-                    <p>Nuestra música no se limita a un género músical, ha incursionado en múltiples géneros, desde rock hasta cumbia, aunque el pop rock es nuestro estilo más recurrente.</p>
-                </div></div>       
+                        <p>Nuestra música no se limita a un género musical; ha incursionado en múltiples géneros, desde rock hasta cumbia, aunque el pop rock es nuestro estilo más recurrente.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <div class="faq-question">¿Qué papel ha jugado la música en su camino espiritual?</div>
                     <div class="faq-answer">
-                    <p>Nuestro grupo surgió juestamente con esa misión, acercarnos y acercar al Señor a todo nuestro público, y la música ha sido esencial en el camino individual y de todo el grupo, ha echo que cada cual descubra que significa la fe y cómo nos guía en el día a día. Creemos firmemente que Dios nos habla a través de las melodías y nos usa como instrumentos para llegar a otros.</p>
-                </div></div>
+                        <p>Nuestro grupo surgió justamente con esa misión: acercarnos y acercar al Señor a todo nuestro público. La música ha sido esencial en el camino individual y de todo el grupo, ha hecho que cada cual descubra qué significa la fe y cómo nos guía en el día a día. Creemos firmemente que Dios nos habla a través de las melodías y nos usa como instrumentos para llegar a otros.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <div class="faq-question">¿Qué pueden esperar los asistentes a sus conciertos?</div>
                     <div class="faq-answer">
-                    <p>Nuestros conciertos son más que presentaciones musicales; son encuentros de oración y comunidad. Intentamos crear un espacio donde todos puedan sentirse acogidos y alegres para olvidar las dificultades de la vida.</p>
-                </div></div>
+                        <p>Nuestros conciertos son más que presentaciones musicales; son encuentros de oración y comunidad. Intentamos crear un espacio donde todos puedan sentirse acogidos y alegres para olvidar las dificultades de la vida.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <div class="faq-question">¿Qué nos cuentan sobre su álbum?</div>
                     <div class="faq-answer">
-                    <p>Estamos en proceso de grabación del álbum "Adorarte" que hasta ahora sólo cuenta con las canciones: "Padre Eterno", "Amor de Días Gises" y "Volver a Confíar" y pronto se incorporará "Bajo la Luz Divina". Pueden escucharlas en nuestra sección dedicada.</p>
-                </div></div>
+                        <p>Estamos en proceso de grabación del álbum "Adorarte" que hasta ahora sólo cuenta con las canciones: "Padre Eterno", "Amor de Días Grises" y "Volver a Confiar", y pronto se incorporará "Bajo la Luz Divina". Pueden escucharlas en nuestra sección dedicada.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <div class="faq-question">¿Qué proyectos tienen para el futuro?</div>
                     <div class="faq-answer">
-                    <p>Jueces5 no se limita a ser un proyecto local; tenemos una visión mucho más grande. Actualmente estamos trabajando en un plan estratégico que ya está documentado y en fase de evaluación. Hemos tenido la bendición de contar con el apoyo de personas e instituciones que creen en nuestro potencial y han decidido financiar esta iniciativa. Su ayuda nos está permitiendo explorar hasta dónde puede llegar este proyecto y todo lo que Jueces5 puede lograr.</p>
-                </div></div>
-            </section>                
-        </div>
-        <!-- Integrantes -->
-        <div id="integrantes" class="page">
-            <section><h2>Conoce al equipo</h2>
-                <div class="integrantes-grid">
-                    <div class="integrante">
-                        <img src="imagenes/integrantes/adriana.webp" alt="foto1" loading="lazy">
-                        <h3>Adriana Alonso Contreras</h3><p>Voz 🎤</p>
-                        <p>Desde pequeña se sintió atraída por la música y el canto gracias a su madre. Formó parte de Jueces5 desde sus inicios y junto a ellos ha mejorado significativamente</p>
-                    </div>
-                    <div class="integrante">
-                        <img src="imagenes/integrantes/yaniela.webp" alt="foto2" loading="lazy">
-                        <h3>Yaniela Rodríguez Pérez</h3><p>Voz 🎤</p>
-                        <p>Tiene 14 años y es parte de la iglesia católica. Hace un año se unió a Jueces5 después de participar en varios eventos culturales de su municipio como aficionada. Al integrarse al grupo, no solo cumplió el sueño de cantar, sino que también fortaleció su fe con Dios, quien ha sido clave en este logro.</p>
-                    </div>
-                    <div class="integrante">
-                        <img src="imagenes/integrantes/pedro.webp" alt="foto3" loading="lazy">
-                        <h3>Pedro Pablo Pérez Villavicencio</h3><p>Bajo/Director 🎸</p>
-                        <p>Tiene 20 años y desde pequeño ha sido católico, asistiendo a la iglesia y creciendo en su fe. Su pasión por la música comenzó cuando tomó clases con su profesor Victor junto con la creación del grupo, enamorándose del bajo, instrumento que sigue siendo su fiel compañero. Disfruta de casi todos los géneros musicales, pero tiene preferencia por el rock, las baladas y la salsa.</p>
-                    </div>
-                    <div class="integrante">
-                        <img src="imagenes/integrantes/christian.webp" alt="foto4" loading="lazy">
-                        <h3>Christian Alejandro Cruz Hernández</h3><p>Batería 🥁</p>
-                        <p>Tiene 23 años, mientras estudiaba en secundaria descubrió que la batería era su lugar seguro. Comenzó la carrera de "Derecho" pero no la terminó para dedicarse completamente a la música.</p>
-                    </div>
-                    <div class="integrante">
-                        <img src="imagenes/integrantes/jessica.webp" alt="foto5" loading="lazy">
-                        <h3>Jessica Hernández Castellón</h3><p>Teclado 🎹</p>
-                        <p>Desde muy pequeña ha tenido la fortuna de ser miembro de la iglesia católica. Fue invitada a ser parte de esta familia como tecladista, aunque no es músico de profesión, pero hace su mejor esfuerzo para aprender y mejorar en el grupo.</p>
-                    </div>
-                    <div class="integrante">
-                        <img src="imagenes/integrantes/emanuel.webp" alt="foto6" loading="lazy">
-                        <h3>Emanuel Jesús Sánchez Insua</h3><p>Guitarra eléctrica 🎸</p>
-                        <p>Tiene 20 años y desde pequeño asiste a la iglesia católica. Lleva tocando la guitarra desde los 14, aprendiendo de manera autodidacta. Aunque empezó con una guitarra acústica (como la mayoría de guitarristas), su meta era tener una eléctrica, gracias a Jueces5 logró esa meta. Apasionado del rock, la música se ha convertido en una parte esencial de su vida y su fe.</p>
-                    </div>
-                    <div class="integrante">
-                        <img src="imagenes/integrantes/angel.webp" alt="foto7" loading="lazy">
-                        <h3>Ángel Luis González Osés</h3><p>Guitarra acústica 🎸</p>
-                        <p>Trabaja en el policlínico de "Santa Isabel de las Lajas" como "Jéfe de Departamento de Estadística" desde pequeño va a la iglesia católica y es miembro de Jueces 5 desde su fundación</p>
+                        <p>Jueces5 no se limita a ser un proyecto local; tenemos una visión mucho más grande. Actualmente estamos trabajando en un plan estratégico que ya está documentado y en fase de evaluación. Hemos tenido la bendición de contar con el apoyo de personas e instituciones que creen en nuestro potencial y han decidido financiar esta iniciativa. Su ayuda nos está permitiendo explorar hasta dónde puede llegar este proyecto y todo lo que Jueces5 puede lograr.</p>
                     </div>
                 </div>
             </section>
         </div>
-        <!-- Galería -->
-         <div id="galeria" class="page">
-            <section>
+
+        <!-- ---------- PÁGINA: INTEGRANTES ---------- -->
+        <div id="integrantes" class="page">
+            <section class="integrantes-section">
+                <h2>Conoce al equipo</h2>
+                <div class="integrantes-grid">
+                    <div class="integrante">
+                        <img src="imagenes/integrantes/adriana.webp" alt="Adriana Alonso Contreras" loading="lazy">
+                        <h3>Adriana Alonso Contreras</h3>
+                        <p class="rol">Voz</p>
+                        <p class="bio-corta">Desde pequeña se sintió atraída por la música y el canto gracias a su madre. Formó parte de Jueces5 desde sus inicios.</p>
+                    </div>
+                    <div class="integrante">
+                        <img src="imagenes/integrantes/pedro.webp" alt="Pedro Pablo Pérez Villavicencio" loading="lazy">
+                        <h3>Pedro Pablo Pérez Villavicencio</h3>
+                        <p class="rol">Bajo / Director</p>
+                        <p class="bio-corta">Tiene 20 años y desde pequeño ha sido católico. Su pasión por la música comenzó cuando tomó clases con su profesor Victor.</p>
+                    </div>
+                    <div class="integrante">
+                        <img src="imagenes/integrantes/christian.webp" alt="Christian Alejandro Cruz Hernández" loading="lazy">
+                        <h3>Christian Alejandro Cruz Hernández</h3>
+                        <p class="rol">Batería</p>
+                        <p class="bio-corta">Tiene 23 años; mientras estudiaba en secundaria descubrió que la batería era su lugar seguro.</p>
+                    </div>
+                    <div class="integrante">
+                        <img src="imagenes/integrantes/jessica.webp" alt="Jessica Hernández Castellón" loading="lazy">
+                        <h3>Jessica Hernández Castellón</h3>
+                        <p class="rol">Teclado</p>
+                        <p class="bio-corta">Desde muy pequeña ha tenido la fortuna de ser miembro de la iglesia católica. Fue invitada a ser parte de esta familia como tecladista.</p>
+                    </div>
+                    <div class="integrante">
+                        <img src="imagenes/integrantes/emanuel.webp" alt="Emanuel Jesús Sánchez Insua" loading="lazy">
+                        <h3>Emanuel Jesús Sánchez Insua</h3>
+                        <p class="rol">Guitarra eléctrica</p>
+                        <p class="bio-corta">Tiene 20 años y desde pequeño asiste a la iglesia católica. Lleva tocando la guitarra desde los 14, aprendiendo de manera autodidacta.</p>
+                    </div>
+                    <div class="integrante">
+                        <img src="imagenes/integrantes/angel.webp" alt="Ángel Luis González Osés" loading="lazy">
+                        <h3>Ángel Luis González Osés</h3>
+                        <p class="rol">Guitarra acústica</p>
+                        <p class="bio-corta">Trabaja en el policlínico de Santa Isabel de las Lajas como Jefe de Departamento de Estadística. Miembro de Jueces5 desde su fundación.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ---------- PÁGINA: GALERÍA ---------- -->
+        <div id="galeria" class="page">
+            <section class="galeria-section">
                 <h2>Galería</h2>
                 <div class="categorias-galeria">
                     <button class="categoria-btn active" data-categoria="todas">Todas</button>
                     <button class="categoria-btn" data-categoria="conciertos">Conciertos</button>
-                    <button class="categoria-btn" data-categoria="cumpleanos">Cumpleaños y Celebraciones</button>
+                    <button class="categoria-btn" data-categoria="cumpleanos">Cumpleaños</button>
                     <button class="categoria-btn" data-categoria="personal">Personal</button>
                 </div>
                 <div class="galeria">
@@ -189,15 +234,15 @@
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/pascua_joven/a.webp" alt="Pascua Joven" loading="lazy">
-                        <figcaption>Concierto en la Pascua Jóven, La Habana.</figcaption>
+                        <figcaption>Concierto en la Pascua Joven, La Habana.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/grabacion_de_amor_de_dias_grises/a.webp" alt="Grabación" loading="lazy">
-                        <figcaption>Proceso de grabación de Amor de Días Grises</figcaption>
+                        <figcaption>Proceso de grabación de Amor de Días Grises.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/ajuria/a.webp" alt="Concierto Navidad" loading="lazy">
-                        <figcaption>Concierto de navidad en Ajuria</figcaption>
+                        <figcaption>Concierto de navidad en Ajuria.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/lajas/b.webp" alt="Concierto Parroquia" loading="lazy">
@@ -209,11 +254,11 @@
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/mariapolis/b.webp" alt="Mariapolis" loading="lazy">
-                        <figcaption>Encuentro en la Mariapolis, Camagüey</figcaption>
+                        <figcaption>Encuentro en la Mariapolis, Camagüey.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/cruces_2023/a.webp" alt="Cruces" loading="lazy">
-                        <figcaption>Iglesia Católica de Cruces (Parroquia La Santa Cruz)</figcaption>
+                        <figcaption>Iglesia Católica de Cruces (Parroquia La Santa Cruz).</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/la-habana/a.webp" alt="Teatro" loading="lazy">
@@ -221,11 +266,11 @@
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/virgen_de_la_caridad_cartagena/a.webp" alt="Cartagena" loading="lazy">
-                        <figcaption>Concierto en el santuario diocesano de la Virgen de la Caridad, <a href="https://www.ecured.cu/Cartagena_(Cienfuegos)" target="_blank" rel="noopener noreferrer">Cartagena/Rodas.</a></figcaption>
+                        <figcaption>Concierto en el santuario diocesano de la Virgen de la Caridad, <a href="https://www.ecured.cu/Cartagena_(Cienfuegos)" target="_blank" rel="noopener noreferrer">Cartagena/Rodas</a>.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/JDJ/a.webp" alt="JDJ" loading="lazy">
-                        <figcaption>Concierto por la <a href="https://www.sepaju.es/jdj-jornada-de-juventud-ork" target="_blank" rel="noopener noreferrer">JDJ (Jornada Diocesana de la Juventud)</a>, <a href="https://es.wikipedia.org/wiki/Cienfuegos    " target="_blank" rel="noopener noreferrer">Cienfuegos.</a></figcaption>
+                        <figcaption>Concierto por la <a href="https://www.sepaju.es/jdj-jornada-de-juventud-ork" target="_blank" rel="noopener noreferrer">JDJ (Jornada Diocesana de la Juventud)</a>, <a href="https://es.wikipedia.org/wiki/Cienfuegos" target="_blank" rel="noopener noreferrer">Cienfuegos</a>.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/asuncion_de_la_virgen_maria/a.webp" alt="Virgen Maria" loading="lazy">
@@ -233,162 +278,146 @@
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/señora_del_carmen/a.webp" alt="Señora del Carmen" loading="lazy">
-                        <figcaption>Concierto por la fiesta patronal de nuestra Señora del Carmen, <a href="https://es.wikipedia.org/wiki/Rodas_(Cuba)" target="_blank" rel="noopener noreferrer">Rodas.</a></figcaption>
+                        <figcaption>Concierto por la fiesta patronal de nuestra Señora del Carmen, <a href="https://es.wikipedia.org/wiki/Rodas_(Cuba)" target="_blank" rel="noopener noreferrer">Rodas</a>.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/festival_juvenil/a.webp" alt="Festival Juvenil" loading="lazy">
-                        <figcaption>Fesitival Juvenil Vocacional en Cienfuegos.</figcaption>
+                        <figcaption>Festival Juvenil Vocacional en Cienfuegos.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/boda_yisel/a.webp" alt="Boda" loading="lazy">
-                        <figcaption>Boda de un miembro de nuestra parroquia</figcaption>
+                        <figcaption>Boda de un miembro de nuestra parroquia.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/primer_concierto/a.webp" alt="Primer concierto" loading="lazy">
-                        <figcaption>Primera actuación en un encuentro de Jóvenes</figcaption>
+                        <figcaption>Primera actuación en un encuentro de Jóvenes.</figcaption>
                     </figure>
                     <figure data-categoria="conciertos">
                         <img src="imagenes/conciertos/primer_instrumental/a.webp" alt="Primer instrumental" loading="lazy">
-                        <figcaption>Primer instrumental</figcaption>
+                        <figcaption>Primer instrumental.</figcaption>
                     </figure>
-                    <!-- Cumpleaños y celebraciones -->
-                     <figure data-categoria="cumpleanos">
+                    <!-- Cumpleaños -->
+                    <figure data-categoria="cumpleanos">
                         <img src="imagenes/cumpleaños/cumple_daniel/a.webp" alt="Daniel" loading="lazy">
-                        <figcaption>Celebrando el cumpleaños de Daniel</figcaption>
+                        <figcaption>Celebrando el cumpleaños de Daniel.</figcaption>
                     </figure>
                     <figure data-categoria="cumpleanos">
                         <img src="imagenes/cumpleaños/cumple_belkys/a.webp" alt="Belkys" loading="lazy">
-                        <figcaption>Celebrando el cumpleaños de Belkys</figcaption>
+                        <figcaption>Celebrando el cumpleaños de Belkys.</figcaption>
                     </figure>
                     <!-- Personal -->
-                     <figure data-categoria="personal">
-                        <img src="imagenes/personal/a.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/b.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/c.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/d.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/e.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/f.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/g.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/h.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/i.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/j.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/k.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
-                    <figure data-categoria="personal">
-                        <img src="imagenes/personal/l.webp" alt="foto" loading="lazy">
-                        <figcaption></figcaption>
-                    </figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/a.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/b.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/c.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/d.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/e.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/f.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/g.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/h.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/i.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/j.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/k.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
+                    <figure data-categoria="personal"><img src="imagenes/personal/l.webp" alt="foto" loading="lazy"><figcaption></figcaption></figure>
                 </div>
             </section>
         </div>
-        <!-- Canciones -->
+
+        <!-- ---------- PÁGINA: CANCIONES ---------- -->
         <div id="canciones" class="page">
-            <section><h2>Nuestra Música</h2>
-               <div class="canciones-lista">
+            <section class="canciones-section">
+                <h2>Nuestra música</h2>
+                <div class="canciones-lista">
                     <div class="cancion">
-                        <div class="cancion-info"><h3>Padre Eterno</h3><p>Álbum: Adorarte</p>
+                        <div class="cancion-info">
+                            <h3>Padre Eterno</h3>
+                            <p>Álbum: Adorarte</p>
                             <audio id="audio1"><source src="musica/padre eterno.mp3" type="audio/mpeg">Tu navegador no soporta el elemento de audio.</audio>
                         </div>
-                        <button class="play-btn" data-audio="audio1">Escuchar</button>
+                        <button class="play-btn" data-audio="audio1" aria-label="Reproducir Padre Eterno"></button>
                     </div>
                     <div class="cancion">
-                        <div class="cancion-info"><h3>Amor de Días Grises</h3><p>Álbum: Adorarte</p>
+                        <div class="cancion-info">
+                            <h3>Amor de Días Grises</h3>
+                            <p>Álbum: Adorarte</p>
                             <audio id="audio2"><source src="musica/amor de dias grises.mp3" type="audio/mpeg">Tu navegador no soporta el elemento de audio.</audio>
                         </div>
-                        <button class="play-btn" data-audio="audio2">Escuchar</button>
+                        <button class="play-btn" data-audio="audio2" aria-label="Reproducir Amor de Días Grises"></button>
                     </div>
                     <div class="cancion">
-                        <div class="cancion-info"><h3>Volver a Confíar</h3><p>Álbum: Adorarte</p>
+                        <div class="cancion-info">
+                            <h3>Volver a Confiar</h3>
+                            <p>Álbum: Adorarte</p>
                             <audio id="audio3"><source src="musica/volver a confiar.mp3" type="audio/mpeg">Tu navegador no soporta el elemento de audio.</audio>
                         </div>
-                        <button class="play-btn" data-audio="audio3">Escuchar</button>
+                        <button class="play-btn" data-audio="audio3" aria-label="Reproducir Volver a Confiar"></button>
                     </div>
                     <div class="cancion">
-                        <div class="cancion-info"><h3>Bajo la Luz Divina (está en proceso de grabación)</h3><p>Álbum: Adorarte</p>
+                        <div class="cancion-info">
+                            <h3>Bajo la Luz Divina <small>(en proceso de grabación)</small></h3>
+                            <p>Álbum: Adorarte</p>
                             <audio id="audio4"><source src="" type="audio/mpeg">Tu navegador no soporta el elemento de audio.</audio>
                         </div>
-                        <button class="play-btn" data-audio="audio4">Escuchar</button>
+                        <button class="play-btn" data-audio="audio4" aria-label="Reproducir Bajo la Luz Divina"></button>
                     </div>
                 </div>
             </section>
+
+            <!-- CONTACTO / REDES -->
+            <section class="contacto-section">
+                <h2>Conéctate con nosotros</h2>
+                <div class="info-contacto">
+                    <p>Teléfono: <a href="tel:+5351234567">+53 51234567</a></p>
+                    <p>Email: <a href="mailto:contacto@jueces5.com">jueces5000@gmail.com</a></p>
+                </div>
+                <div class="redes-sociales">
+                    <a href="https://www.instagram.com/juec.es5?igsh=YWozam4zb3VsMG5s" class="red-social" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=100090258477679" class="red-social" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="https://www.youtube.com/@jueces5?si=tlHLLghrozOim1vh" class="red-social" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+                </div>
+                <div class="compartir">
+                    <button class="btn-compartir" data-red="facebook">Compartir en Facebook</button>
+                    <button class="btn-compartir" data-red="whatsapp">Compartir en WhatsApp</button>
+                </div>
+            </section>
         </div>
-       <section><h2>Conéctate con nosotros</h2>
-            <div class="info-contacto" style="text-align: center; margin: 1.5rem 0; font-size: 1.1rem;">
-                <p style="margin-bottom: 0.8rem;"><i class="fas fa-phone-alt" style="margin-right: 8px;"></i>Teléfono: <a href="tel:+5351234567">+53 51234567</a></p>
-                <p><i class="fas fa-envelope" style="margin-right: 8px;"></i>Email: <a href="mailto:contacto@jueces5.com">jueces5000gmail.com</a></p>
-            </div>
-            <div class="redes-sociales">
-                <a href="https://www.instagram.com/juec.es5?igsh=YWozam4zb3VsMG5s" class="red-social" aria-label="Instagram">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                       <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                       <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                       <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                </a>
-                <a href="https://www.facebook.com/profile.php?id=100090258477679" class="red-social" aria-label="Facebook">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                    </svg>
-                </a>
-                <a href="https://www.youtube.com/@jueces5?si=tlHLLghrozOim1vh" class="red-social" aria-label="YouTube">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
-                        <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
-                    </svg>
-                </a>
-            </div>
-            <!-- Botones para compartir -->
-            <div class="compartir">
-                <button class="btn-compartir" data-red="facebook"><i class="fab fa-facebook"></i> Compartir</button>
-                <button class="btn-compartir" data-red="whatsapp"><i class="fab fa-whatsapp"></i> Compartir</button>
-            </div>
-        </section>
+
     </main>
+
+    <!-- ============ FOOTER ============ -->
     <footer>
         <div class="container">
-            <p>&copy; 2023 Jueces5 - Todos los derechos reservados</p><p class="creditos">Desarrollo web: <a href="mailto:tu@email.com" style="color:inherit; text-decoration:none;">Emanuel.J</a></p>
+            <div class="footer-redes">
+                <a href="https://www.instagram.com/juec.es5?igsh=YWozam4zb3VsMG5s" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100090258477679" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+                <a href="https://www.youtube.com/@jueces5?si=tlHLLghrozOim1vh" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                </a>
+            </div>
+            <p>&copy; 2023 Jueces5 - Todos los derechos reservados</p>
+            <p class="creditos">Desarrollo web: <a href="mailto:tu@email.com">Emanuel.J</a></p>
         </div>
     </footer>
-    <!-- Lightbox para la galería -->
+
+    <!-- ============ LIGHTBOX ============ -->
     <div class="lightbox" id="lightbox">
         <span class="close-lightbox">&times;</span>
         <img id="lightbox-image" src="" alt="">
         <div class="lightbox-caption" id="lightbox-caption"></div>
     </div>
-    <button class="btn-subir" title="Volver arriba">
-        <i class="fas fa-arrow-up"></i>
-    </button>
+
+    <!-- ============ BOTÓN SUBIR ============ -->
+    <button class="btn-subir" title="Volver arriba" aria-label="Volver arriba">↑</button>
+
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
     <script src="main.js" defer></script>
 </body>
